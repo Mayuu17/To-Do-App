@@ -1,0 +1,101 @@
+/* General Page Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+input {
+    padding: 12px;
+    width: 220px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4b6cb7;
+    box-shadow: 0 0 6px rgba(75,108,183,0.5);
+}
+
+/* Add Task Button */
+button {
+    padding: 12px 18px;
+    border: none;
+    background: #4b6cb7;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3a539b;
+    transform: scale(1.05);
+}
+
+/* Todo List */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 25px;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Task Items */
+li {
+    background: white;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #f7f7f7;
+    transform: scale(1.01);
+}
+
+/* Completed Task */
+li.completed {
+    text-decoration: line-through;
+    color: gray;
+    background: #e0e0e0;
+}
+
+/* Delete Button */
+.delete {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.delete:hover {
+    background: darkred;
+}
